@@ -1,8 +1,8 @@
 
-# Project development not completed yet
+# Project development not completed yet do not clone or fork now
 
 
-
+=====================================================================================
 
 # AI Legal Document Assistant
 
