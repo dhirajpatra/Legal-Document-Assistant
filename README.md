@@ -130,6 +130,23 @@ Launch the Streamlit interface:
 streamlit run apps.py
 ```
 
+## For One Step Setup
+
+### Windows: `setup_lda.bat`
+
+Run the setup_lda.bat
+
+### Linux: `setup_lda.sh`
+
+**Windows Notes:**
+
+1. **Administrator Required:** Tesseract OCR and Ollama installations require admin privileges
+2. **Model Parameter:** Run `setup_lda.bat --model phi3:mini-4k` to use a different model
+3. **Manual Steps:** The script opens browser links for manual installation if automatic methods fail
+4. **Service Management:** Ollama runs as a Windows service (starts automatically)
+5. **Tesseract Path:** Windows should automatically add Tesseract to PATH during installation
+
+
 ## 🔒 Privacy and Security Considerations
 
 **CRITICAL**: Users are responsible for:
